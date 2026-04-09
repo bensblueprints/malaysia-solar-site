@@ -1,0 +1,1 @@
+{"id":"/assets/js/products.js","path":"/assets/js/products.js","sha":"8911508cb157197631954d6bb2752c33db21c1ba","mime_type":"application/javascript","size":2383,"site_id":"0f222d4b-fc7a-4f68-86e6-a5dacd8e8c9a","deploy_id":"6981f82597ce6b13230b3a7c"}

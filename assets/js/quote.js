@@ -1,0 +1,1 @@
+{"id":"/assets/js/quote.js","path":"/assets/js/quote.js","sha":"46cdb8bc55730f4cf4b3c985b66ea612fee866f3","mime_type":"application/javascript","size":31921,"site_id":"0f222d4b-fc7a-4f68-86e6-a5dacd8e8c9a","deploy_id":"6981f82597ce6b13230b3a7c"}

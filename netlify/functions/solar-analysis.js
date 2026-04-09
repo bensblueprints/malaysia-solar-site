@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/solar-analysis.js","path":"/netlify/functions/solar-analysis.js","sha":"ed9da2ead0137a8c9ae22b5ec4968b79bb441148","mime_type":"application/javascript","size":15850,"site_id":"0f222d4b-fc7a-4f68-86e6-a5dacd8e8c9a","deploy_id":"6981f82597ce6b13230b3a7c"}
